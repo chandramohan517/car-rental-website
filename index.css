@@ -1,0 +1,792 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+    color: #222;
+}
+
+
+/* NAVBAR */
+
+nav {
+    width: 100%;
+    height: 75px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #222;
+}
+
+.logo span,
+.footer-about span {
+    color: #f5a900;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #222;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f5a900;
+}
+
+
+/* HAMBURGER MENU */
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 28px;
+    height: 3px;
+    background-color: #222;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+
+/* HOME PAGE */
+
+.page1 {
+    min-height: 100vh;
+    padding: 150px 8% 35px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("car1.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.home-content {
+    max-width: 700px;
+    color: white;
+    animation: fadeIn 1s ease;
+}
+
+.welcome {
+    color: #ffc107;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.home-content h1 {
+    font-size: 60px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.home-content h1 span,
+.about-content h1 span,
+.section-heading h1 span,
+.booking-info h1 span {
+    color: #f5a900;
+}
+
+.home-text {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #eeeeee;
+    max-width: 550px;
+}
+
+.home-buttons {
+    margin-top: 30px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 14px 27px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background-color: #f5a900;
+    color: #222;
+}
+
+.secondary-btn {
+    border: 2px solid white;
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: white;
+    transform: translateY(-4px);
+}
+
+.secondary-btn:hover {
+    background-color: white;
+    color: #222;
+    transform: translateY(-4px);
+}
+
+.home-bottom {
+    display: flex;
+    gap: 60px;
+    margin-top: 75px;
+    color: white;
+}
+
+.home-bottom div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.home-bottom i {
+    color: #ffc107;
+    font-size: 27px;
+}
+
+.home-bottom h3 {
+    font-size: 17px;
+}
+
+.home-bottom p {
+    color: #dddddd;
+    font-size: 13px;
+}
+
+
+/* ABOUT PAGE */
+
+.page2 {
+    min-height: 100vh;
+    padding: 110px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+    background-color: #f8f8f8;
+}
+
+.about-image {
+    width: 48%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+.about-image:hover img {
+    transform: scale(1.05);
+}
+
+.about-content {
+    width: 48%;
+}
+
+.small-heading {
+    color: #e6a000;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.about-content h1 {
+    font-size: 40px;
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+.about-content p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 17px;
+}
+
+.about-features {
+    margin: 25px 0;
+}
+
+.about-features div {
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+.about-features i {
+    color: #e6a000;
+    margin-right: 10px;
+}
+
+
+/* CARS PAGE */
+
+.page3 {
+    min-height: 100vh;
+    padding: 110px 7%;
+    background-color: #ffffff;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: #777;
+    font-size: 16px;
+}
+
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.car-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.car-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.car-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.car-card:hover .car-image img {
+    transform: scale(1.08);
+}
+
+.car-info {
+    padding: 22px;
+}
+
+.car-info h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.car-info p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #777;
+    margin-bottom: 18px;
+}
+
+.car-details {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 22px;
+}
+
+.car-details i {
+    color: #e6a000;
+    margin-right: 5px;
+}
+
+.car-btn {
+    display: block;
+    text-align: center;
+    background-color: #f5a900;
+    color: #222;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.car-btn:hover {
+    background-color: #222;
+    color: white;
+}
+
+
+/* BOOKING PAGE */
+
+.page4 {
+    min-height: 100vh;
+    padding: 110px 7%;
+    background-color: #f5f5f5;
+}
+
+.booking-container {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+    align-items: start;
+}
+
+.booking-info {
+    padding-top: 30px;
+}
+
+.booking-info h1 {
+    font-size: 40px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.booking-info > p:not(.small-heading) {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.contact-item i {
+    width: 48px;
+    height: 48px;
+    background-color: #f5a900;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.contact-item h3 {
+    margin-bottom: 5px;
+}
+
+.contact-item p {
+    color: #777;
+}
+
+.booking-form {
+    background-color: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.booking-form h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    border-color: #f5a900;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #f5a900;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #222;
+    color: white;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #171717;
+    color: white;
+    padding: 60px 7% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 35px;
+    margin-bottom: 40px;
+}
+
+.footer-about h2 {
+    margin-bottom: 20px;
+}
+
+.footer-about p {
+    color: #bbb;
+    line-height: 1.8;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.footer-links h3,
+.footer-social h3 {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #f5a900;
+    padding-left: 5px;
+}
+
+.footer-social a {
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    background-color: #333;
+    color: white;
+    border-radius: 50%;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    background-color: #f5a900;
+    color: #222;
+}
+
+.copyright {
+    border-top: 1px solid #444;
+    text-align: center;
+    padding-top: 20px;
+    color: #bbb;
+}
+
+
+
+
+
+
+
+/* ==================================
+   MOBILE RESPONSIVE
+================================== */
+
+@media screen and (max-width: 600px) {
+
+    /* NAVBAR */
+
+    nav {
+        height: 75px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 25px 0;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .nav-links a {
+        font-size: 16px;
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    /* HAMBURGER TO X */
+
+    #menu-toggle:checked + .hamburger span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    #menu-toggle:checked + .hamburger span:nth-child(2) {
+        opacity: 0;
+    }
+
+    #menu-toggle:checked + .hamburger span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+
+
+    /* HOME */
+
+    .page1 {
+        padding: 120px 6% 40px;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .home-text {
+        font-size: 15px;
+    }
+
+    .home-bottom {
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 45px;
+    }
+
+    .home-buttons a {
+        margin-bottom: 12px;
+    }
+
+
+    /* ABOUT */
+
+    .page2 {
+        flex-direction: column;
+        padding: 100px 6%;
+        gap: 30px;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .about-content h1 {
+        font-size: 30px;
+    }
+
+
+    /* CARS */
+
+    .page3 {
+        padding: 100px 6%;
+    }
+
+    .section-heading h1 {
+        font-size: 30px;
+    }
+
+    .car-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+
+    /* BOOKING */
+
+    .page4 {
+        padding: 100px 5%;
+    }
+
+    .booking-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .booking-info h1 {
+        font-size: 30px;
+    }
+
+    .booking-form {
+        padding: 22px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        padding: 45px 6% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+}
+
+
+/* ==================================
+   TABLET RESPONSIVE
+================================== */
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+
+    nav {
+        padding: 0 4%;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    /* HOME */
+
+    .home-content h1 {
+        font-size: 48px;
+    }
+
+    /* ABOUT */
+
+    .page2 {
+        gap: 30px;
+        padding: 100px 5%;
+    }
+
+    .about-content h1 {
+        font-size: 30px;
+    }
+
+    /* CARS */
+
+    .car-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* BOOKING */
+
+    .booking-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* FOOTER */
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
